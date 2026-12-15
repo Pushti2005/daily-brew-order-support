@@ -1,0 +1,61 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500011,2026-12-05T16:54:00,email,where is my order??,open
+T504,9694768704,2026-12-07T22:27:00,instagram,"Package returned without attempt, please reship",open
+T505,9642621108,2026-12-07T07:22:00,chat,Can you share the AWB tracking link for my latest order?,open
+T506,9553290810,2026-12-08T20:04:00,instagram,Can you share the AWB tracking link for my latest order?,open
+T507,9243171768,2026-12-11T06:18:00,chat,Delivery delayed for over a week now!,open
+T508,9131994523,2026-12-05T16:38:00,instagram,"Tracking hasn't updated in days, please check",open
+T509,9203685265,2026-12-14T03:05:00,chat,"Order still shows packed, when will it ship?",open
+T510,9469319644,2026-12-06T09:16:00,email,Can you share the AWB tracking link for my latest order?,open
+T511,9799552991,2026-12-04T02:28:00,chat,Says delivered on app but I didn't receive it,open
+T512,9876500022,2026-12-09T17:20:00,instagram,where is my order??,closed
+T513,9798086909,2026-12-10T22:29:00,chat,"Tracking hasn't updated in days, please check",open
+T514,9982971099,2026-12-06T20:06:00,whatsapp,Delivery delayed for over a week now!,open
+T515,9600282414,2026-12-12T01:04:00,whatsapp,"Order still shows packed, when will it ship?",open
+T516,9999232921,2026-12-09T20:25:00,chat,"Order still shows packed, when will it ship?",closed
+T517,9748232591,2026-12-06T20:26:00,email,Says delivered on app but I didn't receive it,closed
+T518,9945436943,2026-12-03T19:55:00,whatsapp,Delivery delayed for over a week now!,open
+T519,9675770529,2026-12-09T05:11:00,instagram,Says delivered on app but I didn't receive it,open
+T520,9822408848,2026-12-04T14:18:00,email,"Package returned without attempt, please reship",open
+T521,9885879795,2026-12-09T10:01:00,whatsapp,Can you share the AWB tracking link for my latest order?,closed
+T522,9724440558,2026-12-07T21:19:00,chat,Says delivered on app but I didn't receive it,closed
+T523,9129635852,2026-12-10T15:53:00,whatsapp,Can you share the AWB tracking link for my latest order?,open
+T524,9167878777,2026-12-12T23:37:00,email,Can you share the AWB tracking link for my latest order?,closed
+T525,9670073085,2026-12-14T08:57:00,email,Delivery delayed for over a week now!,open
+T526,9187174381,2026-12-08T20:01:00,email,Says delivered on app but I didn't receive it,open
+T527,9694768704,2026-12-06T03:40:00,email,"I never got my coffee, refund please",open
+T528,9399147754,2026-12-07T13:22:00,instagram,"Order still shows packed, when will it ship?",open
+T529,9558234365,2026-12-13T22:40:00,instagram,"Tracking hasn't updated in days, please check",closed
+T530,9739362057,2026-12-05T02:20:00,email,"Package returned without attempt, please reship",closed
+T531,9545461013,2026-12-08T16:09:00,instagram,"Order still shows packed, when will it ship?",open
+T532,9889262019,2026-12-10T19:13:00,whatsapp,"Order still shows packed, when will it ship?",closed
+T533,9607042130,2026-12-09T20:02:00,email,where is my order??,closed
+T534,9686905284,2026-12-07T20:30:00,instagram,Delivery delayed for over a week now!,open
+T535,9916267011,2026-12-10T08:16:00,email,Delivery delayed for over a week now!,open
+T536,9751325257,2026-12-05T16:06:00,instagram,"Package returned without attempt, please reship",open
+T537,9669681065,2026-12-12T03:16:00,chat,"I never got my coffee, refund please",open
+T538,9418587604,2026-12-10T18:19:00,whatsapp,Can you share the AWB tracking link for my latest order?,open
+T539,9669998399,2026-12-12T05:33:00,email,where is my order??,open
+T540,9751325257,2026-12-07T12:57:00,whatsapp,Can you share the AWB tracking link for my latest order?,open
+T541,9167878777,2026-12-11T21:14:00,chat,Says delivered on app but I didn't receive it,open
+T542,9344703907,2026-12-08T02:41:00,email,Delivery delayed for over a week now!,open
+T543,9203685265,2026-12-06T21:36:00,instagram,"Package returned without attempt, please reship",open
+T544,9873174285,2026-12-13T15:53:00,chat,Says delivered on app but I didn't receive it,open
+T545,9266944844,2026-12-05T02:43:00,whatsapp,"Order still shows packed, when will it ship?",open
+T546,9429233929,2026-12-03T19:33:00,instagram,"Order still shows packed, when will it ship?",open
+T547,9910959828,2026-12-06T12:35:00,whatsapp,Delivery delayed for over a week now!,open
+T548,9714097318,2026-12-06T02:56:00,whatsapp,Says delivered on app but I didn't receive it,closed
+T549,9802992685,2026-12-11T22:16:00,email,where is my order??,closed
+T550,9714097318,2026-12-09T14:58:00,email,Says delivered on app but I didn't receive it,open
+T551,9395296179,2026-12-06T09:06:00,whatsapp,"Tracking hasn't updated in days, please check",open
+T552,9881913386,2026-12-09T00:50:00,chat,where is my order??,open
+T553,9325681936,2026-12-06T08:18:00,chat,"Order still shows packed, when will it ship?",open
+T554,9985503942,2026-12-09T01:02:00,instagram,Says delivered on app but I didn't receive it,open
+T555,9910959828,2026-12-14T10:58:00,email,"Order still shows packed, when will it ship?",open
+T556,9106330865,2026-12-11T13:22:00,email,Can you share the AWB tracking link for my latest order?,closed
+T557,9270894498,2026-12-05T04:56:00,instagram,"I never got my coffee, refund please",open
+T558,9455184454,2026-12-12T05:31:00,whatsapp,"I never got my coffee, refund please",open
+T559,9744685429,2026-12-12T00:47:00,whatsapp,"I never got my coffee, refund please",open
+T560,9287095435,2026-12-10T19:37:00,email,Delivery delayed for over a week now!,open

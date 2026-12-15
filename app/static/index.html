@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Brew — Order Support Tool</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1>Daily Brew Support</h1>
+        <p class="subtitle">"Where is my order?"</p>
+      </div>
+      <div class="kpis">
+        <div class="kpi-pill">
+          <span class="kpi-label">Open Tickets</span>
+          <span class="kpi-value" id="kpi-open-tickets">-</span>
+        </div>
+        <div class="kpi-pill kpi-warn">
+          <span class="kpi-label">Shipped &gt; 7d</span>
+          <span class="kpi-value" id="kpi-delayed">-</span>
+        </div>
+        <div class="kpi-pill kpi-danger">
+          <span class="kpi-label">&gt;1 Open Ticket</span>
+          <span class="kpi-value" id="kpi-repeat">-</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search-panel card">
+      <form id="search-form" class="search-form">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search by Phone (9876500011), Order ID (DB10231), or AWB (DL883201)..."
+          autocomplete="off"
+        />
+        <button type="submit" class="btn btn-primary">Search Orders</button>
+        <button type="button" id="clear-search" class="btn btn-secondary">Clear</button>
+      </form>
+      <div class="quick-examples">
+        <span>Try:</span>
+        <button type="button" class="chip" data-query="9876500011">9876500011</button>
+        <button type="button" class="chip" data-query="DB10231">DB10231</button>
+        <button type="button" class="chip" data-query="BD772110">BD772110</button>
+        <button type="button" class="chip" data-query="9876500033">9876500033</button>
+      </div>
+      <div id="search-results" class="search-results hidden"></div>
+    </section>
+
+    <nav class="tabs">
+      <button type="button" class="tab active" data-tab="tickets">Open Tickets Queue</button>
+      <button type="button" class="tab" data-tab="flags">Flagged Alerts</button>
+    </nav>
+
+    <section id="tab-tickets" class="tab-panel active">
+      <div id="tickets-list" class="tickets-list"></div>
+    </section>
+
+    <section id="tab-flags" class="tab-panel">
+      <div class="flags-grid">
+        <div class="card">
+          <h2>Orders Shipped &gt; 7 Days Ago (Not Delivered)</h2>
+          <div id="delayed-orders-list"></div>
+        </div>
+        <div class="card">
+          <h2>Customers With &gt; 1 Open Ticket</h2>
+          <div id="repeat-customers-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
